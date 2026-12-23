@@ -38,6 +38,29 @@ em { font-style: oblique 8deg; }
 
 For desktop use, install the TTF files from the ZIP above.
 
+## Character coverage & what's next
+
+This is version 0.2. The family is ready to use, and I’m still drawing.
+
+| | Sans | Sans UI | Mono |
+|---|---:|---:|---:|
+| Unicode code points | 633 | 633 | 793 |
+| Latin & extended Latin | ✓ | ✓ | ✓ |
+| Cyrillic | ✓ | ✓ | ✓ |
+| Diacritics & combining marks | ✓ | ✓ | ✓ |
+| Fractions, superscripts & subscripts | ✓ | ✓ | ✓ |
+| Currency, math & arrows | ✓ | ✓ | ✓ |
+| Musical symbols | ✓ | ✓ | ✓ |
+| Box drawing & block elements | — | — | ✓ |
+
+Greek coverage is currently limited to Δ Λ Σ Ω λ μ π. CJK ideographs are not included yet.
+
+I plan to keep expanding the character set, adding more languages and symbols as the family evolves. I’d also love to explore CJK someday.
+
+**Missing a character?** [Open an issue](https://github.com/nClear/tsvetkov-sans/issues) and tell me what you need. It might be the next thing I draw.
+
+[Explore all available characters →](https://fonts.nclear.pro/#characters)
+
 ## For AI agents
 
 Read [type.json](type.json) for axes, character coverage, file paths and SHA-256 checksums. Resolve relative paths from the directory containing the manifest. Check the actual text for missing characters before choosing a family.
