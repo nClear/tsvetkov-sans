@@ -1,0 +1,7 @@
+@font-face {
+  font-family: "Tsvetkov Mono";
+  src: url("fonts/TsvetkovMono.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: oblique 0deg 12deg;
+  font-display: swap;
+}

@@ -22,6 +22,24 @@ All three have optical sizing and a continuous slant from upright to 12° right.
 
 ## Use on the web
 
+### npm
+
+```sh
+npm install @nclear/tsvetkov
+```
+
+With a CSS bundler, import the families you need at the top of your stylesheet.
+
+```css
+@import "@nclear/tsvetkov/sans.css";
+@import "@nclear/tsvetkov/ui.css";
+@import "@nclear/tsvetkov/mono.css";
+```
+
+For all three, use `@import "@nclear/tsvetkov/Tsvetkov.css";` instead. When distributing the fonts, include the package’s OFL.txt.
+
+### Plain HTML
+
 Copy [Tsvetkov.css](Tsvetkov.css) and the [fonts](fonts/) directory side by side. Keep [OFL.txt](OFL.txt) with the files.
 
 ```html
@@ -62,6 +80,8 @@ I plan to keep expanding the character set, adding more languages and symbols as
 [Explore all available characters →](https://fonts.nclear.pro/#characters)
 
 ## For AI agents
+
+For projects with a bundler, install `@nclear/tsvetkov` and import only the CSS files you need. The package includes `type.json` and the original WOFF2 files.
 
 Read [type.json](type.json) for axes, character coverage, file paths and SHA-256 checksums. Resolve relative paths from the directory containing the manifest. Check the actual text for missing characters before choosing a family.
 

@@ -1,0 +1,17 @@
+{
+  "name": "@nclear/tsvetkov",
+  "version": "0.2.0",
+  "description": "Self-host Tsvetkov Sans, Sans UI and Mono. Variable WOFF2 fonts for text, interfaces and code.",
+  "license": "OFL-1.1-RFN",
+  "author": "Ilia Tsvetkov (https://nclear.pro/)",
+  "homepage": "https://fonts.nclear.pro/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nClear/tsvetkov-sans.git"
+  },
+  "keywords": ["tsvetkov", "variable-font", "woff2", "typography", "sans-serif", "monospace", "cyrillic", "self-hosted"],
+  "style": "Tsvetkov.css",
+  "main": "Tsvetkov.css",
+  "files": ["Tsvetkov.css", "sans.css", "ui.css", "mono.css", "fonts/*.woff2", "type.json", "OFL.txt"],
+  "publishConfig": { "access": "public" }
+}
