@@ -2,9 +2,11 @@
 
 # Tsvetkov Sans
 
+[![Release v0.2](media/version.svg)](https://github.com/nClear/tsvetkov-sans/releases/tag/v0.2) [![License OFL 1.1](media/license.svg)](OFL.txt)
+
 **Free fonts for you and your AI agent.**
 
-[Try the fonts](https://fonts.nclear.pro/) · [Download v0.2](https://fonts.nclear.pro/downloads/Tsvetkov-Fonts-v0.2.zip) · [Watch the film](https://fonts.nclear.pro/media/loop.mp4) · [Type specs](https://fonts.nclear.pro/reference.html)
+[Try the fonts](https://fonts.nclear.pro/) · [Download v0.2](https://github.com/nClear/tsvetkov-sans/releases/download/v0.2/Tsvetkov-Fonts-v0.2.zip) · [Watch the film](https://fonts.nclear.pro/media/loop.mp4) · [Type specs](https://fonts.nclear.pro/reference.html)
 
 After 28 years in design, I finally drew my first typeface. AI took care of the repetitive technical work. That gave me more time to redraw the same 8 until it felt right.
 

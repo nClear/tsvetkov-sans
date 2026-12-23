@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="24" role="img" aria-label="License OFL 1.1">
+  <title>License OFL 1.1</title>
+  <rect width="124" height="24" rx="5" fill="#26262a"/>
+  <path d="M62 0h57q5 0 5 5v14q0 5-5 5h-57z" fill="#ffb8d8"/>
+  <g font-family="Verdana, sans-serif" font-size="12" text-anchor="middle">
+    <text x="31.0" y="16" fill="white">License</text>
+    <text x="93.0" y="16" fill="#101010">OFL 1.1</text>
+  </g>
+</svg>
