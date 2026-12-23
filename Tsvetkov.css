@@ -1,0 +1,25 @@
+@font-face {
+  font-family: "Tsvetkov Sans";
+  src: url("fonts/TsvetkovSans.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 60% 100%;
+  font-style: oblique 0deg 12deg;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tsvetkov Sans UI";
+  src: url("fonts/TsvetkovSansUI.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 60% 100%;
+  font-style: oblique 0deg 12deg;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tsvetkov Mono";
+  src: url("fonts/TsvetkovMono.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: oblique 0deg 12deg;
+  font-display: swap;
+}
